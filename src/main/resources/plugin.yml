@@ -1,1 +1,10 @@
-
+name: EzanVakti
+version: 1.0.0
+main: com.s4tanist.ezan.EzanPlugin
+api-version: '1.21'
+author: Mustafa
+description: Belirlenen sehir icin gercek ezan vakitlerinde sunucuda ezan okutur.
+commands:
+  ezantest:
+    description: Ezan sesini ve bildirimini test eder.
+    permission: ezan.admin
