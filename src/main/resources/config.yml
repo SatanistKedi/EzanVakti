@@ -1,1 +1,21 @@
+sehir: "Mersin"
+ulke: "Turkey"
+# Aladhan API Diyanet Metodu: 13
+hesaplama-metodu: 13
 
+# Resource Pack icindeki ses tanimi (sounds.json icindeki isim)
+ezan-sesi: "custom.ezan"
+ses-seviyesi: 1.0
+ses-tonu: 1.0
+
+mesajlar:
+  baslik: "&6&l{vakit} Ezanı"
+  alt-baslik: "&f{sehir} için {vakit} vakti girdi."
+  sohbet: "&8[&6Ezan&8] &e{sehir} &fiçin &a{vakit} &fvakti okunuyor..."
+
+vakit-isimleri:
+  Fajr: "İmsak / Sabah"
+  Dhuhr: "Öğle"
+  Asr: "İkindi"
+  Maghrib: "Akşam"
+  Isha: "Yatsı"
